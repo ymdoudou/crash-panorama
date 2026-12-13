@@ -253,6 +253,101 @@ does not change the other.
 | `锂电池_动力电池` | Lithium batteries / EV batteries |
 | `陕西商业航天集群` | Shaanxi commercial space cluster |
 
+## CSRC industries (83)
+
+These are the external partition of Appendix A.7: the China Securities
+Regulatory Commission's classification of listed companies, written as
+section-division. They appear only as keys of `data/alt_partition.json` →
+`tech_mapping.csrc`, which records the share of each CSRC industry's member
+stocks that lie in our technology industries. English names follow the usual
+rendering of the national industry classification (GB/T 4754).
+
+| Chinese | English |
+| --- | --- |
+| `交通运输、仓储和邮政业-多式联运和运输代理业` | Transport, storage and postal services: Multimodal transport and freight forwarding |
+| `交通运输、仓储和邮政业-水上运输业` | Transport, storage and postal services: Water transport |
+| `交通运输、仓储和邮政业-航空运输业` | Transport, storage and postal services: Air transport |
+| `交通运输、仓储和邮政业-装卸搬运和仓储业` | Transport, storage and postal services: Handling and warehousing |
+| `交通运输、仓储和邮政业-道路运输业` | Transport, storage and postal services: Road transport |
+| `交通运输、仓储和邮政业-邮政业` | Transport, storage and postal services: Postal services |
+| `交通运输、仓储和邮政业-铁路运输业` | Transport, storage and postal services: Rail transport |
+| `住宿和餐饮业-住宿业` | Accommodation and catering: Accommodation |
+| `住宿和餐饮业-餐饮业` | Accommodation and catering: Catering |
+| `信息传输、软件和信息技术服务业-互联网和相关服务` | Information transmission, software and IT services: Internet and related services |
+| `信息传输、软件和信息技术服务业-电信、广播电视和卫星传输服务` | Information transmission, software and IT services: Telecommunications, broadcasting and satellite transmission |
+| `信息传输、软件和信息技术服务业-软件和信息技术服务业` | Information transmission, software and IT services: Software and IT services |
+| `农、林、牧、渔业-农、林、牧、渔专业及辅助性活动` | Agriculture, forestry, animal husbandry and fishery: Support activities for agriculture, forestry, husbandry and fishery |
+| `农、林、牧、渔业-农业` | Agriculture, forestry, animal husbandry and fishery: Farming |
+| `农、林、牧、渔业-林业` | Agriculture, forestry, animal husbandry and fishery: Forestry |
+| `农、林、牧、渔业-渔业` | Agriculture, forestry, animal husbandry and fishery: Fishery |
+| `农、林、牧、渔业-畜牧业` | Agriculture, forestry, animal husbandry and fishery: Animal husbandry |
+| `制造业-专用设备制造业` | Manufacturing: Special-purpose machinery |
+| `制造业-仪器仪表制造业` | Manufacturing: Instruments and meters |
+| `制造业-其他制造业` | Manufacturing: Other manufacturing |
+| `制造业-农副食品加工业` | Manufacturing: Agricultural and sideline food processing |
+| `制造业-化学原料和化学制品制造业` | Manufacturing: Chemical materials and products |
+| `制造业-化学纤维制造业` | Manufacturing: Chemical fibres |
+| `制造业-医药制造业` | Manufacturing: Pharmaceuticals |
+| `制造业-印刷和记录媒介复制业` | Manufacturing: Printing and reproduction of recorded media |
+| `制造业-家具制造业` | Manufacturing: Furniture |
+| `制造业-废弃资源综合利用业` | Manufacturing: Recycling of waste resources |
+| `制造业-文教、工美、体育和娱乐用品制造业` | Manufacturing: Stationery, arts and crafts, sporting and recreational goods |
+| `制造业-有色金属冶炼和压延加工业` | Manufacturing: Non-ferrous metal smelting and rolling |
+| `制造业-木材加工和木、竹、藤、棕、草制品业` | Manufacturing: Wood processing and wood, bamboo, rattan, palm and straw products |
+| `制造业-橡胶和塑料制品业` | Manufacturing: Rubber and plastic products |
+| `制造业-汽车制造业` | Manufacturing: Automobiles |
+| `制造业-电气机械和器材制造业` | Manufacturing: Electrical machinery and equipment |
+| `制造业-皮革、毛皮、羽毛及其制品和制鞋业` | Manufacturing: Leather, fur, feather products and footwear |
+| `制造业-石油、煤炭及其他燃料加工业` | Manufacturing: Petroleum, coal and other fuel processing |
+| `制造业-纺织业` | Manufacturing: Textiles |
+| `制造业-纺织服装、服饰业` | Manufacturing: Textile garments and apparel |
+| `制造业-计算机、通信和其他电子设备制造业` | Manufacturing: Computers, communication and other electronic equipment |
+| `制造业-通用设备制造业` | Manufacturing: General-purpose machinery |
+| `制造业-造纸和纸制品业` | Manufacturing: Paper and paper products |
+| `制造业-酒、饮料和精制茶制造业` | Manufacturing: Liquor, beverages and refined tea |
+| `制造业-金属制品、机械和设备修理业` | Manufacturing: Repair of metal products, machinery and equipment |
+| `制造业-金属制品业` | Manufacturing: Metal products |
+| `制造业-铁路、船舶、航空航天和其他运输设备制造业` | Manufacturing: Railway, ship, aerospace and other transport equipment |
+| `制造业-非金属矿物制品业` | Manufacturing: Non-metallic mineral products |
+| `制造业-食品制造业` | Manufacturing: Food manufacturing |
+| `制造业-黑色金属冶炼和压延加工业` | Manufacturing: Ferrous metal smelting and rolling |
+| `卫生和社会工作-卫生` | Health and social work: Health care |
+| `居民服务、修理和其他服务业-机动车、电子产品和日用产品修理业` | Resident services, repair and other services: Repair of motor vehicles, electronics and household goods |
+| `建筑业-土木工程建筑业` | Construction: Civil engineering |
+| `建筑业-建筑安装业` | Construction: Building installation |
+| `建筑业-建筑装饰、装修和其他建筑业` | Construction: Building decoration and other construction |
+| `建筑业-房屋建筑业` | Construction: Building construction |
+| `房地产业-房地产业` | Real estate |
+| `批发和零售业-批发业` | Wholesale and retail trade: Wholesale |
+| `批发和零售业-零售业` | Wholesale and retail trade: Retail |
+| `教育-教育` | Education |
+| `文化、体育和娱乐业-体育` | Culture, sports and entertainment: Sports |
+| `文化、体育和娱乐业-广播、电视、电影和录音制作业` | Culture, sports and entertainment: Radio, television, film and sound recording |
+| `文化、体育和娱乐业-文化艺术业` | Culture, sports and entertainment: Culture and arts |
+| `文化、体育和娱乐业-新闻和出版业` | Culture, sports and entertainment: News and publishing |
+| `水利、环境和公共设施管理业-公共设施管理业` | Water conservancy, environment and public facilities management: Public facilities management |
+| `水利、环境和公共设施管理业-水利管理业` | Water conservancy, environment and public facilities management: Water conservancy management |
+| `水利、环境和公共设施管理业-生态保护和环境治理业` | Water conservancy, environment and public facilities management: Ecological protection and environmental governance |
+| `电力、热力、燃气及水生产和供应业-水的生产和供应业` | Electricity, heat, gas and water supply: Water production and supply |
+| `电力、热力、燃气及水生产和供应业-燃气生产和供应业` | Electricity, heat, gas and water supply: Gas production and supply |
+| `电力、热力、燃气及水生产和供应业-电力、热力生产和供应业` | Electricity, heat, gas and water supply: Electricity and heat production and supply |
+| `科学研究和技术服务业-专业技术服务业` | Scientific research and technical services: Professional technical services |
+| `科学研究和技术服务业-研究和试验发展` | Scientific research and technical services: Research and experimental development |
+| `科学研究和技术服务业-科技推广和应用服务业` | Scientific research and technical services: Technology promotion and application services |
+| `租赁和商务服务业-商务服务业` | Leasing and business services: Business services |
+| `租赁和商务服务业-租赁业` | Leasing and business services: Leasing |
+| `综合-综合` | Conglomerates |
+| `采矿业-开采专业及辅助性活动` | Mining: Mining support activities |
+| `采矿业-有色金属矿采选业` | Mining: Non-ferrous metal ore mining |
+| `采矿业-煤炭开采和洗选业` | Mining: Coal mining and washing |
+| `采矿业-石油和天然气开采业` | Mining: Oil and gas extraction |
+| `采矿业-非金属矿采选业` | Mining: Non-metallic mineral mining |
+| `采矿业-黑色金属矿采选业` | Mining: Ferrous metal ore mining |
+| `金融业-保险业` | Finance: Insurance |
+| `金融业-其他金融业` | Finance: Other financial services |
+| `金融业-货币金融服务` | Finance: Monetary and financial services |
+| `金融业-资本市场服务` | Finance: Capital market services |
+
 ---
 
 Generated by `gen_glossary.py`, which fails the build if any Chinese key or

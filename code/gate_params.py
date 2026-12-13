@@ -14,7 +14,7 @@ builder 模块读它们去生成 frozen/calibration.json —— 这条链是循�
 
 ━━ 谁读它 ━━
     crash_gate_builder      W_T / RISK_ALARM / BAND_* / SHIFT_S0 / RANK_WARMUP
-    early_warning_builder   EW_WATCH / SURGE_W / WARM_COVER / WARM_PRICE
+    early_warning_builder   EW_WATCH / EW_WATCH_SHADOW / SURGE_W / WARM_COVER / WARM_PRICE
     tearing_builder         RANK_WARMUP / EVAL_H / EVAL_WINDOW
     cap_history_builder     COVER_MIN
     views/recalibrate_frozen  生产常数一栏（不再从 builder 模块反读）
@@ -46,7 +46,7 @@ PARAMS_PATH = next((p for p in _CANDIDATES if p.exists()), _CANDIDATES[0])
 DEFAULTS = {
     "w_T": 0.45, "risk_alarm": 0.65, "shift_s0": 0.15,
     "band_elevated": 0.20, "band_critical": 0.40, "rank_warmup": 250,
-    "ew_watch": 0.66, "surge_w": 60, "warm_cover": 120, "warm_price": 250,
+    "ew_watch": 0.66, "ew_watch_shadow": 0.76, "surge_w": 60, "warm_cover": 120, "warm_price": 250,
     "eval_h": 10, "eval_w0": "2024-01-01", "eval_w1": "2026-08-26",
     "cover_min": 0.70,
 }

@@ -1,0 +1,209 @@
+﻿stock_code,company_name_zh,source_label_refetch_2026_12_14,source_label_at_freeze_if_recorded,label_before_recorded_change,final_industry,type,main_product_test,side_before,side_after,csrc_industry,basis
+000009,中国宝安,电池,,,综合行业,differs from source; origin not distinguishable,,,,金融业-其他金融业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+000011,深物业A,物业管理,,,房地产,source relabelled after the snapshot,,,,房地产业-房地产业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+000016,*ST康佳A,,,,家电行业,no source label on refetch date,,,,制造业-计算机、通信和其他电子设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000056,*ST皇庭,一般零售,,,房地产服务,source relabelled after the snapshot,,,,租赁和商务服务业-商务服务业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+000069,华侨城Ａ,社会服务,,,房地产开发,differs from source; origin not distinguishable,,,,房地产业-房地产业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+000408,藏格矿业,化肥行业,,化肥行业,电子化学品,recorded adjustment,does_not_fit,traditional,technology,制造业-化学原料和化学制品制造业,"main product: Potassium chloride 82.4% of revenue, lithium carbonate 16.6%; neither line is an electronic chemical"
+000550,江铃汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000570,苏常柴Ａ,通用设备,,,汽车零部件,differs from source; origin not distinguishable,,,,制造业-通用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+000572,海马汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000625,长安汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000652,泰达股份,综合Ⅱ,,,综合行业,source relabelled after the snapshot,,,,批发和零售业-批发业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+000736,中交发展,房地产服务,房地产综合服务,,房地产综合服务,stray source label; class excluded (<3 constituents),,,,房地产业-房地产业,left as delivered; excluded from the computation by the three-constituent rule
+000792,盐湖股份,化肥行业,,化肥行业,电子化学品,recorded adjustment,does_not_fit,traditional,technology,制造业-化学原料和化学制品制造业,"main product: Potash products 77.6%, lithium products 18.8%; neither line is an electronic chemical"
+000800,一汽解放,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000868,安凯客车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000901,航天科技,汽车行业,,汽车行业,仪器仪表,recorded adjustment,does_not_fit,traditional,technology,制造业-汽车制造业,"main product: Automotive electronic products 77.3%, aerospace applications 16.0%; largest line is an automotive part"
+000906,浙商中拓,物流行业,,,贸易行业,differs from source; origin not distinguishable,,,,租赁和商务服务业-商务服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+000951,中国重汽,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000957,中通客车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000973,佛塑科技,塑胶制品,,塑胶制品,电子化学品,recorded adjustment,does_not_fit,traditional,technology,制造业-橡胶和塑料制品业,"main product: Biaxially oriented film 35.6%, dialysis and protective materials 19.3%; plastics, not electronic chemicals"
+000980,众泰汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+000988,华工科技,电子元件,,电子元件,通用设备,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Optoelectronic devices 42.5%, sensing components 28.1%, laser processing equipment 25.3%; largest lines are electronic components"
+001220,世盟股份,,,,汽车零部件,no source label on refetch date,,,,,endpoint returns no label (empty or '--'); final class as held in the snapshot
+001312,福恩股份,纺织服饰,纺织服饰,,纺织服饰,stray source label; class excluded (<3 constituents),,,,制造业-纺织业,left as delivered; excluded from the computation by the three-constituent rule
+001358,兴欣新材,化学原料,,,化学制品,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+001382,新亚电缆,,,,输配电气,no source label on refetch date,,,,制造业-电气机械和器材制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+001390,古麒绒材,,,,纺织服装,no source label on refetch date,,,,制造业-皮革、毛皮、羽毛及其制品和制鞋业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+001393,维通利,电力设备,,,通用设备,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+001400,江顺科技,通用设备,,,电子元件,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002001,新 和 成,医药制造,,,化学制品,differs from source; origin not distinguishable,,,,制造业-医药制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002050,三花智控,家电行业,,家电行业,专用设备,recorded adjustment,does_not_fit,traditional,technology,制造业-通用设备制造业,"main product: Refrigeration and air-conditioning components 59.9%, automotive parts 40.1%; neither is special-purpose equipment"
+002052,同洲电子,电力设备,,,家电行业,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002150,正泰电源,光伏设备,,光伏设备,电源设备,recorded adjustment,arguable,technology,technology,制造业-电气机械和器材制造业,"main product: PV and storage inverters 52.7%, tool cabinets 26.5%; inverters fit both PV equipment and power-supply equipment"
+002168,ST惠程,化学制药,,,电网设备,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002177,御银股份,一般零售,,,计算机设备,source relabelled after the snapshot,,,,制造业-专用设备制造业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+002188,中天服务,房地产服务,,,专业服务,differs from source; origin not distinguishable,,,,房地产业-房地产业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002265,建设工业,国防军工,,,汽车零部件,differs from source; origin not distinguishable,,,,制造业-汽车制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002270,华明装备,电网设备,,,专用设备,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002281,光迅科技,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+002289,宇顺电子,通信服务,,光学光电子,计算机设备,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Electrical equipment 27.7%, touch display modules 25.7%, data-centre services 24.7%; no single line is computer equipment"
+002309,中利集团,电网设备,,,光伏设备,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002380,科远智慧,电子信息,,,软件服务,differs from source; origin not distinguishable,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002420,毅昌科技,综合Ⅱ,,,家电行业,source relabelled after the snapshot,,,,制造业-橡胶和塑料制品业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+002491,通鼎互联,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-电气机械和器材制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+002591,恒大高新,互联网服务,,,化工行业,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002594,比亚迪,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+002609,捷顺科技,,,,电子信息,no source label on refetch date,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+002612,朗姿股份,医疗美容,,,纺织服装,source relabelled after the snapshot,,,,制造业-纺织服装、服饰业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+002639,雪人集团,机械行业,,,通用设备,differs from source; origin not distinguishable,,,,制造业-通用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+002645,华宏科技,环保行业,,环保行业,小金属,recorded adjustment,fits,traditional,technology,制造业-废弃资源综合利用业,"main product: Rare-earth resource recycling 52.1%, magnetic materials 24.3%; rare earths belong to minor metals"
+002731,*ST萃华,,,,珠宝首饰,no source label on refetch date,,,,制造业-文教、工美、体育和娱乐用品制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+002848,高斯贝尔,消费电子零部件及组装,,,家电行业,source relabelled after the snapshot,,,,制造业-计算机、通信和其他电子设备制造业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+002943,宇晶股份,通用设备,,,专用设备,differs from source; origin not distinguishable,,,,制造业-通用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300052,中青宝,计算机,计算机,,计算机,stray source label; class excluded (<3 constituents),,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,left as delivered; excluded from the computation by the three-constituent rule
+300059,东方财富,电子信息,,,券商信托,differs from source; origin not distinguishable,,,,金融业-资本市场服务,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300078,思创智联,,,,电子信息,no source label on refetch date,,,,制造业-计算机、通信和其他电子设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+300124,汇川技术,电子元件,,,电机,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300308,中际旭创,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+300342,天银机电,家电行业,,家电行业,专用设备,recorded adjustment,does_not_fit,traditional,technology,制造业-通用设备制造业,"main product: Refrigerator compressor parts 61.6%, radar and aerospace information equipment 38.4%"
+300394,天孚通信,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+300430,*ST益通,医药生物,,,机械行业,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300435,中泰股份,专用设备,,,燃气,differs from source; origin not distinguishable,,,,电力、热力、燃气及水生产和供应业-燃气生产和供应业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300475,香农芯创,电子元件,,,贸易行业,differs from source; origin not distinguishable,,,,批发和零售业-批发业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300480,光力科技,专用设备,,专用设备,半导体,recorded adjustment,fits,technology,technology,制造业-仪器仪表制造业,"main product: Semiconductor packaging and test equipment 52.6%, safety monitoring products 42.9%"
+300492,华图山鼎,教育,,,工程咨询服务,differs from source; origin not distinguishable,,,,教育-教育,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300502,新易盛,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+300545,联得装备,光学光电子,,光学光电子,专用设备,recorded adjustment,fits,technology,technology,制造业-专用设备制造业,main product: Equipment 97.8% (display and assembly equipment)
+300548,长芯博创,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+300572,安车检测,通用设备,,,专业服务,differs from source; origin not distinguishable,,,,制造业-仪器仪表制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300584,海辰药业,医药制造,,,化学制药,differs from source; origin not distinguishable,,,,制造业-医药制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300607,拓斯达,机械行业,,,专用设备,differs from source; origin not distinguishable,,,,制造业-通用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300620,光库科技,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+300640,德艺文创,工艺商品,工艺商品,,工艺商品,stray source label; class excluded (<3 constituents),,,,制造业-文教、工美、体育和娱乐用品制造业,left as delivered; excluded from the computation by the three-constituent rule
+300656,民德电子,电子元件,,,电子信息,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300747,锐科激光,电子元件,,电子元件,光学光电子,recorded adjustment,fits,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Continuous-wave fibre lasers 81.9%, pulsed fibre lasers 9.5%"
+300863,卡倍亿,汽车行业,,汽车行业,汽车零部件,recorded adjustment,fits,traditional,technology,制造业-汽车制造业,"main product: Automotive wire and cable 83.9%, new-energy vehicle cable 10.5%"
+300886,华业香料,化学制品,,,美容护理,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+300972,万辰集团,农牧饲渔,,,商业百货,differs from source; origin not distinguishable,,,,批发和零售业-零售业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301021,英诺激光,电子元件,,电子元件,光学光电子,recorded adjustment,fits,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Lasers 56.4%, laser modules 31.5%"
+301039,中集车辆,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301091,深城交,软件开发,,,工程咨询服务,differs from source; origin not distinguishable,,,,科学研究和技术服务业-专业技术服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301113,雅艺科技,装修装饰,,,家用轻工,differs from source; origin not distinguishable,,,,制造业-家具制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301122,采纳股份,医疗器械,,,包装材料,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301139,*ST元道,,,,通信服务,no source label on refetch date,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301141,中科磁业,小金属,,,电子元件,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301232,飞沃科技,风电设备,,风电设备,航天航空,recorded adjustment,does_not_fit,technology,technology,制造业-通用设备制造业,"main product: Fasteners 85.4%, mainly for wind turbines; largest line belongs to wind-power equipment"
+301269,华大九天,软件开发,,,半导体,differs from source; origin not distinguishable,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301501,恒鑫生活,,,,造纸印刷,no source label on refetch date,,,,制造业-造纸和纸制品业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301511,德福科技,电池,,电池,电子元件,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Lithium-battery copper foil 80.6%, circuit copper foil 14.3%; largest line is a battery material"
+301513,尚水智能,电力设备,,,通用设备,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301531,春光集团,有色金属,,,电子元件,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301590,优优绿能,,,,电源设备,no source label on refetch date,,,,制造业-电气机械和器材制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301595,太力科技,非金属材料Ⅱ,,,家用轻工,differs from source; origin not distinguishable,,,,制造业-橡胶和塑料制品业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+301611,珂玛科技,非金属材料,,非金属材料,电子,recorded adjustment,arguable,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Advanced ceramic parts 90.7%, largely for semiconductor equipment; fits non-metallic materials and electronics"
+301622,英思特,电子元件,,电子元件,小金属,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Magnetic assemblies 54.7%, single-magnet devices 36.3%; components, not minor metals"
+301628,强达电路,,,,电子元件,no source label on refetch date,,,,,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301631,壹连科技,,,,电子元件,no source label on refetch date,,,,制造业-计算机、通信和其他电子设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301633,港迪技术,,,,专用设备,no source label on refetch date,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301668,昊创瑞通,,,,电网设备,no source label on refetch date,,,,制造业-电气机械和器材制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+301669,高特电子,电力设备,电力设备,,电力设备,stray source label; class excluded (<3 constituents),,,,制造业-电气机械和器材制造业,left as delivered; excluded from the computation by the three-constituent rule
+301683,慧谷新材,基础化工,基础化工,,基础化工,stray source label; class excluded (<3 constituents),,,,制造业-化学原料和化学制品制造业,left as delivered; excluded from the computation by the three-constituent rule
+600006,东风股份,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600066,宇通客车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600104,上汽集团,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600105,永鼎股份,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-电气机械和器材制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+600151,航天机电,汽车零部件,,,光伏设备,differs from source; origin not distinguishable,,,,制造业-汽车制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600160,巨化股份,化工行业,,,化学原料,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600166,福田汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600250,南京商旅,社会服务,,,国际贸易,differs from source; origin not distinguishable,,,,水利、环境和公共设施管理业-公共设施管理业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600256,广汇能源,煤炭,煤炭,,煤炭,stray source label; class excluded (<3 constituents),,,,采矿业-煤炭开采和洗选业,left as delivered; excluded from the computation by the three-constituent rule
+600292,电投水电,公用事业,,,环保工程,differs from source; origin not distinguishable,,,,水利、环境和公共设施管理业-生态保护和环境治理业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600303,曙光股份,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600330,天通股份,非金属材料,,非金属材料,半导体,recorded adjustment,arguable,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Electronic materials 86.6% (piezoelectric crystals, sapphire); fits non-metallic materials and semiconductors"
+600375,汉马科技,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600378,昊华科技,化工行业,,,化学原料,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600418,江淮汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600439,瑞贝卡,工艺商品,工艺商品,,工艺商品,stray source label; class excluded (<3 constituents),,,,制造业-皮革、毛皮、羽毛及其制品和制鞋业,left as delivered; excluded from the computation by the three-constituent rule
+600482,中国动力,船舶制造,,船舶制造,专用设备,recorded adjustment,does_not_fit,traditional,technology,制造业-铁路、船舶、航空航天和其他运输设备制造业,"main product: Diesel power 49.7%, mainly marine; largest line belongs to shipbuilding"
+600487,亨通光电,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-电气机械和器材制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+600513,联环药业,医药制造,,,化学制药,differs from source; origin not distinguishable,,,,制造业-医药制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600515,海南机场,航空机场,航空机场,,航空机场,stray source label; class excluded (<3 constituents),,,,房地产业-房地产业,left as delivered; excluded from the computation by the three-constituent rule
+600520,三佳科技,半导体,,,专用设备,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600596,新安股份,农药兽药,,农药兽药,电子化学品,recorded adjustment,does_not_fit,traditional,technology,制造业-化学原料和化学制品制造业,"main product: Agrochemicals 47.0% own-produced plus 8.1% traded, silicon basic products 17.0%"
+600666,奥瑞德,计算机,,,光学光电子,differs from source; origin not distinguishable,,,,制造业-非金属矿物制品业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600686,金龙汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600703,三安光电,光学光电子,,,半导体,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600704,物产中大,物流行业,,,贸易行业,differs from source; origin not distinguishable,,,,批发和零售业-批发业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600725,云维股份,煤炭行业,煤炭行业,,煤炭行业,stray source label; class excluded (<3 constituents),,,,批发和零售业-批发业,left as delivered; excluded from the computation by the three-constituent rule
+600733,北汽蓝谷,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600755,厦门国贸,国际贸易,,,贸易行业,differs from source; origin not distinguishable,,,,租赁和商务服务业-商务服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600841,动力新科,,,,汽车整车,no source label on refetch date,,,,制造业-通用设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+600880,博瑞传播,软件开发,,,教育,differs from source; origin not distinguishable,,,,文化、体育和娱乐业-新闻和出版业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+600925,苏能股份,煤炭行业,煤炭行业,,煤炭行业,stray source label; class excluded (<3 constituents),,,,采矿业-煤炭开采和洗选业,left as delivered; excluded from the computation by the three-constituent rule
+600936,北投科技,计算机,计算机,,计算机,stray source label; class excluded (<3 constituents),,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,left as delivered; excluded from the computation by the three-constituent rule
+601059,信达证券,,证券,,证券,stray source label; class excluded (<3 constituents),,,,金融业-资本市场服务,left as delivered; excluded from the computation by the three-constituent rule
+601112,振石股份,,,,玻璃玻纤,no source label on refetch date,,,,制造业-非金属矿物制品业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601127,赛力斯,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601136,首创证券,证券,证券,,证券,stray source label; class excluded (<3 constituents),,,,金融业-资本市场服务,left as delivered; excluded from the computation by the three-constituent rule
+601198,东兴证券,,,,券商信托,no source label on refetch date,,,,金融业-资本市场服务,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601208,东材科技,塑料制品,,塑料制品,电子,recorded adjustment,fits,traditional,technology,制造业-化学原料和化学制品制造业,"main product: Electronic materials 30.0%, optical films 27.5%, new-energy materials 25.0%"
+601238,广汽集团,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601333,广深铁路,铁路公路,铁路公路,,铁路公路,stray source label; class excluded (<3 constituents),,,,交通运输、仓储和邮政业-铁路运输业,left as delivered; excluded from the computation by the three-constituent rule
+601633,长城汽车,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601777,千里科技,,,,汽车整车,no source label on refetch date,,,,制造业-汽车制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+601869,长飞光纤,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+601965,中国汽研,社会服务,社会服务,,社会服务,stray source label; class excluded (<3 constituents),,,,科学研究和技术服务业-专业技术服务业,left as delivered; excluded from the computation by the three-constituent rule
+601969,海南矿业,石油石化,石油石化,,石油石化,stray source label; class excluded (<3 constituents),,,,采矿业-黑色金属矿采选业,left as delivered; excluded from the computation by the three-constituent rule
+603049,中策橡胶,,,,橡胶制品,no source label on refetch date,,,,制造业-橡胶和塑料制品业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603083,剑桥科技,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+603092,德力佳,,,,电机,no source label on refetch date,,,,制造业-通用设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603096,新经典,,,,文化传媒,no source label on refetch date,,,,,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603124,江南新材,,,,电子元件,no source label on refetch date,,,,制造业-计算机、通信和其他电子设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603162,海通发展,航运港口,,,食品饮料,differs from source; origin not distinguishable,,,,交通运输、仓储和邮政业-水上运输业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603166,福达股份,汽车行业,,,汽车零部件,differs from source; origin not distinguishable,,,,制造业-汽车制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603172,万丰股份,化学原料,,,造纸印刷,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603196,璞源材料,电池,,,纺织服装,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603205,健尔康,,,,医疗器械,no source label on refetch date,,,,制造业-专用设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603207,小方制药,化学制药,,,医药制造,differs from source; origin not distinguishable,,,,制造业-医药制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603208,江山欧派,木业家具,,,装修建材,differs from source; origin not distinguishable,,,,制造业-木材加工和木、竹、藤、棕、草制品业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603221,爱丽家居,塑胶制品,,,装修建材,differs from source; origin not distinguishable,,,,制造业-橡胶和塑料制品业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603284,林平发展,,,,造纸印刷,no source label on refetch date,,,,制造业-造纸和纸制品业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603285,键邦股份,,,,化学制品,no source label on refetch date,,,,,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603293,埃泰克,汽车,汽车,,汽车,stray source label; class excluded (<3 constituents),,,,制造业-计算机、通信和其他电子设备制造业,left as delivered; excluded from the computation by the three-constituent rule
+603334,丰倍生物,,,,环保行业,no source label on refetch date,,,,制造业-废弃资源综合利用业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+603392,万泰生物,体外诊断,,,生物制品,source relabelled after the snapshot,,,,制造业-医药制造业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+603407,长裕集团,基础化工,,,玻璃陶瓷,differs from source; origin not distinguishable,,,,制造业-化学原料和化学制品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+603703,盛洋科技,光学光电子,,光学光电子,通信设备,recorded adjustment,fits,technology,technology,制造业-电气机械和器材制造业,"main product: RF cable 45.9%, display devices 32.1%"
+603929,亚翔集成,装修装饰,,装修装饰,工程建设,recorded adjustment,fits,traditional,traditional,建筑业-建筑安装业,main product: Engineering construction (clean rooms) 96.7%
+605099,共创草坪,家用轻工,,,塑料制品,differs from source; origin not distinguishable,,,,制造业-文教、工美、体育和娱乐用品制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+605117,德业股份,光伏设备,,光伏设备,电网设备,recorded adjustment,arguable,technology,technology,制造业-电气机械和器材制造业,"main product: Storage inverters 42.7%, storage battery packs 31.4%; fits PV equipment and grid equipment"
+605228,神通科技,汽车行业,,汽车行业,汽车零部件,recorded adjustment,fits,traditional,technology,制造业-汽车制造业,"main product: Interior trim parts 63.5%, powertrain parts 29.7%"
+605303,园林股份,工程建设,,,园林工程,differs from source; origin not distinguishable,,,,建筑业-土木工程建筑业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688001,华兴源创,专用设备,,专用设备,半导体,recorded adjustment,arguable,technology,technology,制造业-专用设备制造业,"main product: Test equipment 49.4% (display panels and semiconductors), fixtures 42.9%"
+688004,博汇科技,互联网服务,,,软件开发,differs from source; origin not distinguishable,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688011,新光光电,光学光电子,,光学光电子,国防军工,recorded adjustment,fits,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Optical target and scene simulation systems 73.0%, optical guidance 9.3%; defence customers"
+688017,绿的谐波,机械行业,,,仪器仪表,differs from source; origin not distinguishable,,,,制造业-通用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688048,长光华芯,半导体,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+688087,英科再生,家居用品,,,塑胶制品,source relabelled after the snapshot,,,,制造业-废弃资源综合利用业,"source label is not in the snapshot's class set, so the source changed it after the snapshot; not an adjustment"
+688102,斯瑞新材,有色金属,,有色金属,电子,recorded adjustment,does_not_fit,technology,technology,制造业-有色金属冶炼和压延加工业,"main product: High-strength copper alloy materials 44.5%, electrical contact materials 23.3%; non-ferrous products"
+688121,*ST卓然,,,,专用设备,no source label on refetch date,,,,制造业-专用设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+688122,西部超导,有色金属,,有色金属,国防军工,recorded adjustment,arguable,technology,technology,制造业-有色金属冶炼和压延加工业,"main product: High-end titanium alloys 53.4%, superconducting products 30.6%; a non-ferrous product sold mainly to defence"
+688150,莱特光电,光学光电子,,,半导体,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688167,炬光科技,半导体,,光学光电子,光通信,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Laser optical components 44.7%, semiconductor laser components 16.3%; largest line belongs to optics and optoelectronics"
+688195,腾景科技,光学光电子,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+688205,德科立,光学光电子,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+688206,概伦电子,软件开发,,,半导体,differs from source; origin not distinguishable,,,,信息传输、软件和信息技术服务业-软件和信息技术服务业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688283,坤恒顺维,专用设备,,专用设备,仪器仪表,recorded adjustment,fits,technology,technology,制造业-仪器仪表制造业,main product: Radio test and simulation instruments 90.0%
+688313,仕佳光子,通讯行业,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+688392,骄成超声,专用设备,,专用设备,半导体,recorded adjustment,does_not_fit,technology,technology,制造业-专用设备制造业,"main product: Parts 33.6%, ultrasonic equipment for batteries 28.7%; semiconductor equipment only 12.5%"
+688450,光格科技,电网设备,,,仪器仪表,differs from source; origin not distinguishable,,,,制造业-计算机、通信和其他电子设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688498,源杰科技,半导体,,,光通信,moved to optical communication (class not in source),,technology,technology,制造业-计算机、通信和其他电子设备制造业,"class created for optical-communication devices, modules and fibre, split from the source classes"
+688556,高测股份,光伏设备,,光伏设备,专用设备,recorded adjustment,does_not_fit,technology,technology,制造业-专用设备制造业,"main product: Silicon wafers and slicing services 51.0%, PV cutting consumables 21.9%; largest line belongs to PV"
+688585,上纬新材,塑料制品,,塑料制品,专用设备,recorded adjustment,does_not_fit,traditional,technology,制造业-化学原料和化学制品制造业,"main product: Materials for wind-turbine blades 46.2%, corrosion-resistant materials 38.0%; resins, not equipment"
+688596,正帆科技,专用设备,,专用设备,电子化学品,recorded adjustment,does_not_fit,technology,technology,制造业-专用设备制造业,"main product: Process-critical systems 57.7%, semiconductor equipment parts 17.4%; gases and materials only 13.8%"
+688598,金博股份,非金属材料Ⅱ,非金属材料Ⅱ,,非金属材料Ⅱ,stray source label; class excluded (<3 constituents),,,,制造业-非金属矿物制品业,left as delivered; excluded from the computation by the three-constituent rule
+688630,芯碁微装,专用设备,,专用设备,半导体,recorded adjustment,does_not_fit,technology,technology,制造业-专用设备制造业,main product: PCB lithography systems 76.7%; semiconductor lithography 16.6%
+688635,长进光子,通信,通信,,通信,stray source label; class excluded (<3 constituents),,,,制造业-计算机、通信和其他电子设备制造业,left as delivered; excluded from the computation by the three-constituent rule
+688668,鼎通科技,通信设备,,通信设备,电子元件,recorded adjustment,fits,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Communication connector assemblies 61.3%, automotive connectors 25.8%"
+688681,科汇股份,输配电气,,,电子元件,differs from source; origin not distinguishable,,,,制造业-电气机械和器材制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688683,莱尔科技,消费电子,,消费电子,电子,recorded adjustment,does_not_fit,technology,technology,制造业-计算机、通信和其他电子设备制造业,"main product: Battery current collectors 57.0%, functional adhesive films 20.5%"
+688700,东威科技,专用设备,,,半导体,differs from source; origin not distinguishable,,,,制造业-专用设备制造业,"either an earlier adjustment of ours, whose basis was not recorded, or a later relabelling by the source"
+688712,北芯生命,,,,医疗器械,no source label on refetch date,,,,,endpoint returns no label (empty or '--'); final class as held in the snapshot
+688750,金天钛业,,,,国防军工,no source label on refetch date,,,,制造业-有色金属冶炼和压延加工业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+688806,C泰诺,医药生物,医药生物,,医药生物,stray source label; class excluded (<3 constituents),,,,制造业-医药制造业,left as delivered; excluded from the computation by the three-constituent rule
+688808,联讯仪器,机械设备,,机械设备,半导体,recorded adjustment,fits,traditional,technology,制造业-仪器仪表制造业,"main product: Semiconductor test equipment 49.5%, electronic measuring instruments 42.6% (report date 2025-09-30)"
+688816,易思维,,,,仪器仪表,no source label on refetch date,,,,制造业-仪器仪表制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+688818,电科蓝天,,,,航天航空,no source label on refetch date,,,,制造业-铁路、船舶、航空航天和其他运输设备制造业,endpoint returns no label (empty or '--'); final class as held in the snapshot
+688836,C宇树-W,机械设备,,,通用设备,recorded adjustment,fits,traditional,technology,制造业-通用设备制造业,"main product: Humanoid robots 51.1%, quadruped robots 41.1%"

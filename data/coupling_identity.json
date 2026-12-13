@@ -1,0 +1,48 @@
+{
+ "generated": "2026-12-03 22:38",
+ "identity": "log(1+dd_t1) - log(1+dd_t0) = log(1+r) - log(M_t1/M_t0), exact; Δdd = r(1+dd_t0) iff M_t1 = M_t0",
+ "window": [
+  "2024-01-01",
+  "2026-08-26"
+ ],
+ "dd_lookback": 250,
+ "week": "last trading day of ISO week",
+ "A_stock": {
+  "stock_weeks": 691971,
+  "share_peak_unchanged": 0.871,
+  "share_new_peak": 0.0606,
+  "share_old_peak_dropped": 0.0683,
+  "abs_err_pp_all": {
+   "p50": 0.0,
+   "p90": 0.8838,
+   "p99": 13.0578
+  },
+  "abs_err_pp_when_unchanged_max": 0.0
+ },
+ "B_industry_median": {
+  "industry_weeks": 13600,
+  "abs_err_pp": {
+   "p50": 0.8194,
+   "p90": 2.3512,
+   "p99": 4.7509
+  },
+  "corr_exact_vs_approx": null,
+  "weekly_classification_agreement": 0.9666,
+  "weeks_dd_rule": 923,
+  "weeks_return_rule": 845,
+  "weeks_both": 657,
+  "share_dd_rule_weeks_reproduced": 0.7118,
+  "err_on_dd_rule_weeks_pp": {
+   "p50": 0.9401,
+   "p90": 3.3141,
+   "p99": 7.6129
+  },
+  "err_on_dd_rule_weeks_mean_signed_pp": -1.0557
+ },
+ "C_persistence_spearman": {
+  "k1": 0.9841,
+  "k2": 0.9698,
+  "k5": 0.9321,
+  "k10": 0.8768
+ }
+}

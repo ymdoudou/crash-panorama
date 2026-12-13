@@ -92,6 +92,9 @@ OUT_PATH = SCRIPT_DIR / "early_warning_daily.json"
 # 取中位 0.66。**不是 ALARM** —— 召回只有 4/6，它买的是提前量不是覆盖率。
 # 重新标定的条件：SEVERE 事件集发生变化时（episodes_causal.json 重建后）。
 EW_WATCH = P("ew_watch")
+# 影子阈值（2026-12-12 固定）：按「起点前」目标重标得 0.76。只写 watch_shadow 一列，
+# 不进任何判定或推送 —— 它的用途是在冻结之后的新事件上与 0.66 并行比较。
+EW_WATCH_SHADOW = P("ew_watch_shadow")
 
 SURGE_W = P("surge_w")        # surge 的因果基线窗口
 WARM_COVER = P("warm_cover")  # 杀空秩的暖机（通道本身起步晚，暖机短一点换覆盖）
@@ -312,6 +315,7 @@ def main():
             "pS": pS,
             "ew_base": base, "ew_full": full,
             "watch": None if base is None else (base > EW_WATCH),
+            "watch_shadow": None if base is None else (base > EW_WATCH_SHADOW),
         })
 
     # 历史分位：EW 自身的扩展窗口秩。这不是阈值，是「今天在自己历史里的位置」。
@@ -334,7 +338,8 @@ def main():
                       "（6 折 0.66~0.76，σ=0.0373）。全集：召回 4/6、报警率 29.7%、"
                       "合计提前日 37（Layer1 是 6/6 / 26.8% / 22）。详见 crash_panorama 5.6。",
         "params": {"surge_window": SURGE_W, "warmup_cover": WARM_COVER,
-                   "warmup_price": WARM_PRICE, "ew_watch": EW_WATCH},
+                   "warmup_price": WARM_PRICE, "ew_watch": EW_WATCH,
+                   "ew_watch_shadow": EW_WATCH_SHADOW},
         "formulas": {
             "surge_cover": "融券偿还额(t) / mean(融券偿还额[t−60..t−1])，P 集合合计",
             "pT_fwd": "1 − pT = rank(T)　（Layer1 的 pT 用 1−rank(T)，方向相反）",

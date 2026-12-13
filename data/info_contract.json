@@ -1,0 +1,165 @@
+{
+ "window": [
+  "2024-01-01",
+  "2026-08-26"
+ ],
+ "A_revision": {
+  "n_cells": 68859,
+  "only_frozen": 0,
+  "only_live": 0,
+  "m_rel": {
+   "n": 68859,
+   "share_unchanged": 0.9663,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.51025
+  },
+  "cap_rel": {
+   "n": 68859,
+   "share_unchanged": 0.9691,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.1834
+  },
+  "d_pp": {
+   "n": 68859,
+   "share_unchanged": 0.9504,
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 31.60078
+  },
+  "sign_flips": 285,
+  "sign_flip_share": 0.00414
+ },
+ "B_late": {
+  "late_by_quarter": {
+   "2023Q3": {
+    "late": 152,
+    "n": 5121,
+    "share": 0.0297
+   },
+   "2023Q4": {
+    "late": 158,
+    "n": 5201,
+    "share": 0.0304
+   },
+   "2024Q1": {
+    "late": 128,
+    "n": 5146,
+    "share": 0.0249
+   },
+   "2024Q2": {
+    "late": 108,
+    "n": 5160,
+    "share": 0.0209
+   },
+   "2024Q3": {
+    "late": 138,
+    "n": 5193,
+    "share": 0.0266
+   },
+   "2024Q4": {
+    "late": 63,
+    "n": 5201,
+    "share": 0.0121
+   },
+   "2025Q1": {
+    "late": 97,
+    "n": 5201,
+    "share": 0.0187
+   },
+   "2025Q2": {
+    "late": 58,
+    "n": 5201,
+    "share": 0.0112
+   },
+   "2025Q3": {
+    "late": 60,
+    "n": 5201,
+    "share": 0.0115
+   },
+   "2025Q4": {
+    "late": 3,
+    "n": 5200,
+    "share": 0.0006
+   },
+   "2026Q1": {
+    "late": 17,
+    "n": 5200,
+    "share": 0.0033
+   }
+  },
+  "late_share_all": 0.0172,
+  "updated_after_notice_share": 0.8157,
+  "asof_cells": 1175,
+  "asof_cells_affected": 25,
+  "asof_cap_dev": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 0.21878,
+   "share_within_1pct": 0.9906
+  },
+  "asof_by_quarter": {
+   "2023Q3": {
+    "median": 0.0,
+    "max": 0.07953
+   },
+   "2023Q4": {
+    "median": 0.0,
+    "max": 0.0
+   },
+   "2024Q1": {
+    "median": 0.0,
+    "max": 0.00755
+   },
+   "2024Q2": {
+    "median": 0.0,
+    "max": 0.0
+   },
+   "2024Q3": {
+    "median": 0.0,
+    "max": 0.00995
+   },
+   "2024Q4": {
+    "median": 0.0,
+    "max": 0.0
+   },
+   "2025Q1": {
+    "median": 0.0,
+    "max": 0.0181
+   },
+   "2025Q2": {
+    "median": 0.0,
+    "max": 0.0
+   },
+   "2025Q3": {
+    "median": 0.0,
+    "max": 0.21878
+   },
+   "2025Q4": {
+    "median": 0.0,
+    "max": 0.01268
+   },
+   "2026Q1": {
+    "median": 0.0,
+    "max": 0.04986
+   }
+  }
+ },
+ "C_roster": {
+  "matrix_codes": 5203,
+  "with_values_in_window": 5201,
+  "first_value_after_window_start": 206,
+  "last_value_before_window_end": 2,
+  "delist": {
+   "delisted_in_window": 106,
+   "in_universe": 0,
+   "by_year": {
+    "2024": 55,
+    "2025": 32,
+    "2026": 19
+   },
+   "share_of_window_universe": 0.02
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "generated": "2026-12-14",
+ "snapshot": "2026-08-26",
+ "source": "East Money F10 company profile, field sshy",
+ "n_stocks": 5203,
+ "n_rows": 208,
+ "kinds": {
+  "differs from source; origin not distinguishable": 67,
+  "source relabelled after the snapshot": 9,
+  "no source label on refetch date": 53,
+  "recorded adjustment": 42,
+  "stray source label; class excluded (<3 constituents)": 21,
+  "moved to optical communication (class not in source)": 16
+ },
+ "n_rec": 42,
+ "n_new": 16,
+ "n_src": 9,
+ "n_amb": 67,
+ "n_nol": 53,
+ "n_sml": 21,
+ "n_ours": 58,
+ "n_ours_share": 0.0111,
+ "n_diff": 134,
+ "n_diff_share": 0.0258,
+ "new_class_n": 17,
+ "new_class_sources": {
+  "通讯行业": 12,
+  "半导体": 3,
+  "光学光电子": 2
+ },
+ "grades": {
+  "does_not_fit": 21,
+  "arguable": 6,
+  "fits": 15
+ },
+ "trad_to_tech": 15,
+ "tech_to_trad": 0,
+ "trad_to_tech_nf": 9,
+ "small_classes": 17,
+ "small_stocks": 21,
+ "class_moves": [
+  [
+   "专用设备",
+   "半导体",
+   "recorded adjustment",
+   4
+  ],
+  [
+   "化肥行业",
+   "电子化学品",
+   "recorded adjustment",
+   2
+  ],
+  [
+   "家电行业",
+   "专用设备",
+   "recorded adjustment",
+   2
+  ],
+  [
+   "电子元件",
+   "光学光电子",
+   "recorded adjustment",
+   2
+  ],
+  [
+   "汽车行业",
+   "汽车零部件",
+   "recorded adjustment",
+   2
+  ],
+  [
+   "汽车行业",
+   "仪器仪表",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "塑胶制品",
+   "电子化学品",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "电子元件",
+   "通用设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光伏设备",
+   "电源设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "通信服务",
+   "计算机设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "环保行业",
+   "小金属",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光学光电子",
+   "专用设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "风电设备",
+   "航天航空",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "电池",
+   "电子元件",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "非金属材料",
+   "电子",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "电子元件",
+   "小金属",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "非金属材料",
+   "半导体",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "船舶制造",
+   "专用设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "农药兽药",
+   "电子化学品",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "塑料制品",
+   "电子",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光学光电子",
+   "通信设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "装修装饰",
+   "工程建设",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光伏设备",
+   "电网设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光学光电子",
+   "国防军工",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "有色金属",
+   "电子",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "有色金属",
+   "国防军工",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "半导体",
+   "光通信",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "专用设备",
+   "仪器仪表",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "光伏设备",
+   "专用设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "塑料制品",
+   "专用设备",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "专用设备",
+   "电子化学品",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "通信设备",
+   "电子元件",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "消费电子",
+   "电子",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "机械设备",
+   "半导体",
+   "recorded adjustment",
+   1
+  ],
+  [
+   "机械设备",
+   "通用设备",
+   "recorded adjustment",
+   1
+  ]
+ ],
+ "sw2_member_overlap": {
+  "n_ind": 110,
+  "median": 0.754,
+  "q1": 0.6,
+  "q3": 0.889,
+  "n_ge_80": 47,
+  "n_lt_50": 17,
+  "stock_weighted": 0.711,
+  "n_stocks": 5178
+ },
+ "drift_check": {
+  "n": 21,
+  "same": 19,
+  "none": 1
+ }
+}

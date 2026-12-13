@@ -1,25 +1,31 @@
 # A Coupling Diagnostic for Event-Based Forecast Evaluation
 
-**Data and code accompanying the paper** · A leading measure and a three-layer
-monitor for the AI-economy sectors of the China A-share market
+**Data and code accompanying the paper** · with evidence on valuation divergence
+and deep drawdowns in the China A-share market
 
 **English** | [中文](#中文说明)
 
 Data through **2026-08-26**; frozen window 2024-01-01 to 2026-08-26,
-642 trading days. Snapshot generated 2026-11-21 16:31 (Beijing time).
+642 trading days. Snapshot generated 2026-12-15 15:57 (Beijing time).
 
 ```
-data/   24 datasets   every input behind the paper's results, all taken from the frozen region
-code/   18 scripts    how the raw data becomes each indicator
+data/   38 datasets   every input behind the paper's results, all taken from the frozen region
+code/   30 scripts    how the raw data becomes each indicator
 MANIFEST.json         per-file sha256, byte size and source path
 GLOSSARY.md           every Chinese key, industry and sector name, mapped to English
 ```
 
 ## What level of reproducibility
 
-This repository supports **verification-level** reproduction: every number in
-the paper can be recomputed from `data/`. That is the level review and
-replication actually need. One command checks it:
+This repository supports **verification-level** reproduction: every number the
+paper computes from the frozen files and the saved evidence files can be
+recomputed from `data/`. Three groups need inputs that are not in this package:
+the no-predictability simulations and the day bootstrap of Section 5.6 read the
+stock-level panel, and the partition rebuilds of Appendix A.7 and the
+off-production points of the valuation-percentile scan (Section 6.8) use the
+current earnings panel. For these the package carries the scripts and their
+saved outputs, and the inputs are available from the corresponding author on
+request. One command checks the rest:
 
 ```bash
 python3 reproduce.py            # prints paper value / recomputed value / difference
@@ -54,6 +60,19 @@ One item to note: `p_gap` / `p_d_tech` / `p_d_trad` in `tearing_paper.json` are
 expanding-window ranks computed from a 250-day warm-up **before** the frozen
 window, and are fixed per row. Do not try to recompute those three columns from
 the series in this file; you will get different numbers.
+
+## Two notes on recorded provenance
+
+`alt_partition.json` records `self_check_vs_csrc_script.own = false`. The check
+compares the own-partition row with an earlier standalone script that applied
+only the valuation-coverage filter (108 industries, 1027 events) rather than the
+full panel filters used in Appendix A.7 (101 industries, 1028 events); the
+tearing AUC differs in the fourth decimal (0.5241 against 0.5239). The CSRC row
+reproduces that script exactly (`csrc = true`).
+
+The provenance text inside the frozen `gate_params.json` predates the revised
+threshold evaluation of Section 8. Where the two differ, the paper is
+authoritative; frozen files are not edited after sealing.
 
 ## Thresholds are not in the code
 
@@ -99,6 +118,23 @@ scope: they serve continuous operation and have nothing to do with the
 reproducibility of this paper. The same applies to the scripts that generate the
 paper page itself, which are typesetting rather than method.
 
+Two **external inputs** are fingerprinted but not redistributed. Both are
+record-level third-party data (the Shenwan classification change history and
+the exchanges' delisting lists), and the licence below excludes such records.
+What the paper computes from them is in `data/` (`alt_partition.json`,
+`info_contract.json`). The sha256 pins the exact input the paper used, and the
+interface below is where it came from. Both upstream lists are revised over
+time, so a fresh fetch measures drift since the fetch date rather than
+reproducing these bytes; the files themselves are available from the
+corresponding author on request.
+
+| Frozen file | Source | Fetched | sha256 |
+|---|---|---|---|
+| `sw_clf_hist_paper.json` | akshare stock_industry_clf_hist_sw | 2026-12-12 | `eb8200ca1beafc32306987ca0e70e4dcb02b0550e40aa21a2024d9f1f2ffa426` |
+| `delist_paper.json` | akshare stock_info_sh_delist + stock_info_sz_delist | 2026-12-12 | `441339e257c72f6c5746ecdb55e5f49d233055878ec32bba1d05bf997b7da50e` |
+| `em_sshy_refetch_paper.json` | 东方财富 F10 公司概况接口 CompanySurveyAjax 的 sshy / sszjhhy 字段 | 2026-12-14 | `c997ea03ae4f4b513614eb20609a9e10e10484859a0e423c7d53d984fad8c597` |
+| `em_business_mix_42_paper.json` | 东方财富 F10 经营分析接口 BusinessAnalysis/PageAjax 的主营构成 | 2026-12-14 | `889ce426af2f0bee809a5cff9a90310ea8f6a5b33cbf8280b54f964af15d2430` |
+
 ## Authors
 
 **Yumei Dou 窦玉梅** (corresponding author) · yumei.dou@inaicapital.com
@@ -125,24 +161,27 @@ See `LICENSE`. Cite via `CITATION.cff` or the DOI recorded there.
 
 # 事件型预测评估中的耦合诊断
 
-**随文数据集与代码** · A 股 AI 经济的前兆度量与三层判定系统
+**随文数据集与代码** · 附 A 股估值分化与深度下跌的证据
 
-[English](#valuation-tearing-and-deep-drawdowns) | **中文**
+[English](#a-coupling-diagnostic-for-event-based-forecast-evaluation) | **中文**
 
 数据截止日 **2026-08-26**；冻结窗口 2024-01-01 ~ 2026-08-26，642 个交易日。
-本快照生成于 2026-11-21 16:31（北京时间）。
+本快照生成于 2026-12-15 15:57（北京时间）。
 
 ```
-data/   24 个数据集     论文全部结论的输入，全部取自冻结区
-code/   18 份构造代码   把数据变成指标的方法
+data/   38 个数据集     论文全部结论的输入，全部取自冻结区
+code/   30 份构造代码   把数据变成指标的方法
 MANIFEST.json          逐文件 sha256、字节数与来源路径
 GLOSSARY.md            数据里全部中文键名、行业名、板块名的中英对照
 ```
 
 ## 可复现到哪一级
 
-本仓库支持**验证级**复现：论文里的每一个数字，都能从 `data/` 重算出来。
-这也是审稿与复核实际需要的那一级。一条命令即可核对：
+本仓库支持**验证级**复现：论文由冻结文件与保存的证据文件算出的每一个数字，
+都能从 `data/` 重算出来。有三组需要包外输入：第 5.6 节的无可预测性模拟与按交易日的
+bootstrap 读个股面板，附录 A.7 的分类重建与估值分位扫描（第 6.8 节）的非生产格点
+用当前财报面板。这三组随包提供脚本与保存的输出，输入可向通讯作者索取。
+其余部分一条命令即可核对：
 
 ```bash
 python3 reproduce.py            # 逐项打印「论文值 / 重算值 / 差」
@@ -170,6 +209,16 @@ python3 reproduce.py --lang en  # 同一份报告，英文输出
 **一处需要注意**：`tearing_paper.json` 里的 `p_gap` / `p_d_tech` / `p_d_trad`
 是扩展窗口秩，由冻结窗之前的 250 日暖机期算出，已作为取值固化在每一行。
 不要试图从本文件的序列重算这三列，会得到不同的数字。
+
+## 两条出处说明
+
+`alt_partition.json` 里记着 `self_check_vs_csrc_script.own = false`。该自检把自建分类一行
+与早先一个独立脚本比对，那个脚本只用了估值覆盖过滤（108 个行业、1027 个事件），
+而附录 A.7 用的是完整的面板过滤（101 个行业、1028 个事件）；撕裂的 AUC 在第四位小数上不同
+（0.5241 对 0.5239）。证监会一行与该脚本逐位一致（`csrc = true`）。
+
+冻结的 `gate_params.json` 里的出处文字早于第 8 节修订后的阈值评估。两者不一致处以论文为准；
+冻结文件封存后不作改动。
 
 ## 阈值不在代码里
 
@@ -207,6 +256,19 @@ python3 reproduce.py --lang en  # 同一份报告，英文输出
 日频流水线编排、消息推送、数据采集等运维脚本不在发布范围：
 它们服务于系统的持续运行，与本文的可复现性无关。
 论文页面本身的生成脚本同理，属于排版而非方法。
+
+另有两份**外部输入**只发指纹、不发原件：申万行业分类变动史与沪深退市名单，
+都是第三方的逐条记录，而下文的许可不转售这类记录。由它们算出的结论在
+`data/` 里（`alt_partition.json`、`info_contract.json`）。sha256 钉住论文用的
+那一份输入，来源接口列在下面。两份上游名单都会随时间修订，重新取数得到的是
+取得日之后的漂移，不会是同一串字节；原件可向通讯作者索取。
+
+| 冻结文件 | 来源 | 取得日期 | sha256 |
+|---|---|---|---|
+| `sw_clf_hist_paper.json` | akshare stock_industry_clf_hist_sw（申万行业分类变动历史） | 2026-12-12 | `eb8200ca1beafc32306987ca0e70e4dcb02b0550e40aa21a2024d9f1f2ffa426` |
+| `delist_paper.json` | akshare stock_info_sh_delist + stock_info_sz_delist（沪深终止上市名单） | 2026-12-12 | `441339e257c72f6c5746ecdb55e5f49d233055878ec32bba1d05bf997b7da50e` |
+| `em_sshy_refetch_paper.json` | 东方财富 F10 公司概况接口 CompanySurveyAjax 的 sshy / sszjhhy 字段（逐股重抓） | 2026-12-14 | `c997ea03ae4f4b513614eb20609a9e10e10484859a0e423c7d53d984fad8c597` |
+| `em_business_mix_42_paper.json` | 东方财富 F10 经营分析接口 BusinessAnalysis/PageAjax 的主营构成（42 家） | 2026-12-14 | `889ce426af2f0bee809a5cff9a90310ea8f6a5b33cbf8280b54f964af15d2430` |
 
 ## 作者
 

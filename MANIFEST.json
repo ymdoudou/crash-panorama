@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21 16:31",
+ "generated": "2026-12-15 15:57",
  "note": "本目录是发布快照，生产系统绝不读取它；生产改动后需重跑 make_paper_release.py 才会同步。",
  "data": [
   {
@@ -50,6 +50,34 @@
    "bytes": 11281,
    "sha256": "f2b948ed4bedf3bd",
    "desc": "行业分类对照事实（自建口径 vs 申万 vs 证监会）"
+  },
+  {
+   "file": "taxonomy_adjust.json",
+   "src": "stock_cache/frozen/taxonomy_adjust_paper.json",
+   "bytes": 3878,
+   "sha256": "4b6308fd93c89975",
+   "desc": "行业分类调整记录汇总与申万二级成员重合度（§2.3）"
+  },
+  {
+   "file": "supplementary_table_s2.csv",
+   "src": "stock_cache/frozen/supplementary_table_s2.csv",
+   "bytes": 48937,
+   "sha256": "41c16d546f565e04",
+   "desc": "补充表 S2：与东财源标签的逐股差异、类型与依据"
+  },
+  {
+   "file": "taxonomy_move_grading.json",
+   "src": "stock_cache/frozen/taxonomy_move_grading_paper.json",
+   "bytes": 5419,
+   "sha256": "6dbadf4ea925e542",
+   "desc": "S2 中 42 条有记录迁移按主营产品的逐条复核"
+  },
+  {
+   "file": "taxonomy_revert_sens.json",
+   "src": "stock_cache/frozen/taxonomy_revert_sens_paper.json",
+   "bytes": 19379,
+   "sha256": "5e4268f7781c0f48",
+   "desc": "撤回 S2 迁移后的面板与 gap 敏感性（§2.3）"
   },
   {
    "file": "calibration.json",
@@ -164,6 +192,76 @@
    "desc": "阈值口径的命中/误报/规避与叠加增量检验"
   },
   {
+   "file": "coupling_null_sim.json",
+   "src": "stock_cache/frozen/coupling_null_sim_paper.json",
+   "bytes": 1034950,
+   "sha256": "09bae7dc210d508c",
+   "desc": "§5.6 无可预测性世界的模拟（500 世界×3 口径，事件合并 3 周）：dd 的 AUC 有多少来自事件定义本身"
+  },
+  {
+   "file": "coupling_null_sim_gap0.json",
+   "src": "stock_cache/frozen/coupling_null_sim_gap0_paper.json",
+   "bytes": 1035726,
+   "sha256": "da9664208e790962",
+   "desc": "同上，事件合并间隔 0，检验合并规则不是结论的来源"
+  },
+  {
+   "file": "coupling_identity.json",
+   "src": "stock_cache/frozen/coupling_identity_paper.json",
+   "bytes": 1077,
+   "sha256": "214713a10b88df1d",
+   "desc": "Δdd = r(1+dd) 恒等式在实际计算里的精度（逐股、行业中位、持续性）"
+  },
+  {
+   "file": "industry_panel_bootstrap.json",
+   "src": "stock_cache/frozen/industry_panel_bootstrap_paper.json",
+   "bytes": 15410,
+   "sha256": "b70417946cd1a0e1",
+   "desc": "§5.6 面板的按日区块 bootstrap 与分区制移位检验"
+  },
+  {
+   "file": "shift_test_calibration.json",
+   "src": "stock_cache/frozen/shift_test_calibration_paper.json",
+   "bytes": 290615,
+   "sha256": "d416d329afa803dc",
+   "desc": "两种移位检验在已知零假设下的实际水平（含制度断点情形）"
+  },
+  {
+   "file": "onset_eval.json",
+   "src": "stock_cache/frozen/onset_eval_paper.json",
+   "bytes": 26543,
+   "sha256": "4635f911affb422c",
+   "desc": "§7/§8.1a 预报目标分开报告：事件起点 vs 最深日，LOEO 机会水平与 AUC 移位 p"
+  },
+  {
+   "file": "cap_price_decomp.json",
+   "src": "stock_cache/frozen/cap_price_decomp_paper.json",
+   "bytes": 243678,
+   "sha256": "c18d586f0cbcb922",
+   "desc": "§6.4 cap 的价格贡献与盈利/增长贡献分解，及追溯修订量"
+  },
+  {
+   "file": "cap_sensitivity_full.json",
+   "src": "stock_cache/frozen/cap_sensitivity_full_paper.json",
+   "bytes": 20771,
+   "sha256": "a800e1bfc2e1a508",
+   "desc": "§6.8 cap 分位敏感性的完整网格：42 个格点全部跑满面板检验"
+  },
+  {
+   "file": "info_contract.json",
+   "src": "stock_cache/frozen/info_contract_paper.json",
+   "bytes": 2575,
+   "sha256": "3e12144a5292aba6",
+   "desc": "§6.4 历史信息契约：追溯修订、迟报、名册"
+  },
+  {
+   "file": "alt_partition.json",
+   "src": "stock_cache/frozen/alt_partition_paper.json",
+   "bytes": 19205,
+   "sha256": "2b377b250f93552c",
+   "desc": "附录 A.7 替代行业划分（证监会、申万二级快照、申万二级时点）下的面板检验与 gap 预报；含外部行业 → 科技侧的映射"
+  },
+  {
    "file": "paper_claims.json",
    "generated": true,
    "src": "views/paper_cn.html (DOC_DATA.s7)",
@@ -241,8 +339,8 @@
    "file": "gate_params.py",
    "src": "stock_cache/gate_params.py",
    "group": "访问层",
-   "bytes": 3832,
-   "sha256": "d0ca4642180d814c",
+   "bytes": 3875,
+   "sha256": "3dff88501c9f22af",
    "desc": "阈值的唯一权威读取层"
   },
   {
@@ -265,8 +363,8 @@
    "file": "early_warning_builder.py",
    "src": "stock_cache/early_warning_builder.py",
    "group": "三层判定量",
-   "bytes": 18010,
-   "sha256": "f0d2cb0ff0555328",
+   "bytes": 18402,
+   "sha256": "d254f0bb298ad753",
    "desc": "Layer0 前瞻"
   },
   {
@@ -289,8 +387,8 @@
    "file": "cap_sensitivity_scan.py",
    "src": "stock_cache/cap_sensitivity_scan.py",
    "group": "§6.8 统计方法",
-   "bytes": 11553,
-   "sha256": "e08f5acf978d1b94",
+   "bytes": 12162,
+   "sha256": "385347ea14a426ba",
    "desc": "cap 两个分位的敏感性扫描；按比值扰动，生产格点自证"
   },
   {
@@ -316,7 +414,141 @@
    "bytes": 8841,
    "sha256": "e9cc0b6ba9b5a072",
    "desc": "把上述三者的输入与输出裁到冻结窗并写入 frozen/"
+  },
+  {
+   "file": "coupling_null_sim.py",
+   "src": "stock_cache/coupling_null_sim.py",
+   "group": "R2 耦合诊断",
+   "bytes": 26934,
+   "sha256": "d81b2343463e2a0d",
+   "desc": "无可预测性世界的模拟；load_prices / shift_maps / evaluate 被下列脚本复用"
+  },
+  {
+   "file": "coupling_identity_check.py",
+   "src": "stock_cache/coupling_identity_check.py",
+   "group": "R2 耦合诊断",
+   "bytes": 7349,
+   "sha256": "ecb83ac129463f34",
+   "desc": "Δdd = r(1+dd) 恒等式精度"
+  },
+  {
+   "file": "industry_panel_bootstrap.py",
+   "src": "stock_cache/industry_panel_bootstrap.py",
+   "group": "R2 统计方法",
+   "bytes": 11044,
+   "sha256": "d3dd1854fcef094c",
+   "desc": "按日区块 bootstrap 与分区制移位"
+  },
+  {
+   "file": "shift_test_calibration.py",
+   "src": "stock_cache/shift_test_calibration.py",
+   "group": "R2 统计方法",
+   "bytes": 5809,
+   "sha256": "6de3745dcf63204e",
+   "desc": "两种移位检验在已知零假设下的水平"
+  },
+  {
+   "file": "onset_vs_peak_eval.py",
+   "src": "stock_cache/onset_vs_peak_eval.py",
+   "group": "R2 预报目标",
+   "bytes": 18074,
+   "sha256": "33b1d06471595c5e",
+   "desc": "起点 vs 最深日；LOEO 机会水平与 AUC 移位 p"
+  },
+  {
+   "file": "base_builder.py",
+   "src": "stock_cache/base_builder.py",
+   "group": "度量构造",
+   "bytes": 15430,
+   "sha256": "c42ba5e5a93a6110",
+   "desc": "逐季度估值参照（implied_base）的构造；下列三者依赖它"
+  },
+  {
+   "file": "cap_price_decomp.py",
+   "src": "stock_cache/cap_price_decomp.py",
+   "group": "R2 信息契约",
+   "bytes": 13471,
+   "sha256": "272f081607c86ed4",
+   "desc": "cap 的价格/非价格分解与追溯修订量"
+  },
+  {
+   "file": "info_contract_check.py",
+   "src": "stock_cache/info_contract_check.py",
+   "group": "R2 信息契约",
+   "bytes": 10690,
+   "sha256": "577a9b13004e60a3",
+   "desc": "追溯修订、迟报、名册与退市名单"
+  },
+  {
+   "file": "csrc_partition_check.py",
+   "src": "stock_cache/csrc_partition_check.py",
+   "group": "R2 替代划分",
+   "bytes": 12157,
+   "sha256": "fb0a519bc37bf5b2",
+   "desc": "证监会分类下的面板检验（静态划分）"
+  },
+  {
+   "file": "alt_partition_check.py",
+   "src": "stock_cache/alt_partition_check.py",
+   "group": "R2 替代划分",
+   "bytes": 13279,
+   "sha256": "d10a543ce2df2f31",
+   "desc": "四个划分同一管线；自检复现 csrc_partition_check 的结果"
+  },
+  {
+   "file": "freeze_r2_evidence.py",
+   "src": "stock_cache/freeze_r2_evidence.py",
+   "group": "R2 替代划分",
+   "bytes": 4704,
+   "sha256": "c5d41980bcb53bf5",
+   "desc": "把上述结论与外部快照只增不改地写入 frozen/，前后比对既有冻结件的 sha256"
+  },
+  {
+   "file": "taxonomy_revert_sens.py",
+   "src": "stock_cache/taxonomy_revert_sens.py",
+   "group": "R2 替代划分",
+   "bytes": 14416,
+   "sha256": "58b1d7e37ecc0d4e",
+   "desc": "撤回补充表 S2 的行业迁移后重建面板；自检复现 A.7 的自建分类一行"
   }
  ],
- "missing": []
+ "missing": [],
+ "external": [
+  {
+   "file": "sw_clf_hist_paper.json",
+   "redistributed": false,
+   "source": "akshare stock_industry_clf_hist_sw（申万行业分类变动历史）",
+   "fetched": "2026-12-12",
+   "use": "附录 A.7 申万二级时点划分的输入",
+   "bytes": 1372180,
+   "sha256": "eb8200ca1beafc32306987ca0e70e4dcb02b0550e40aa21a2024d9f1f2ffa426"
+  },
+  {
+   "file": "delist_paper.json",
+   "redistributed": false,
+   "source": "akshare stock_info_sh_delist + stock_info_sz_delist（沪深终止上市名单）",
+   "fetched": "2026-12-12",
+   "use": "§6.4 幸存者检验的输入",
+   "bytes": 46704,
+   "sha256": "441339e257c72f6c5746ecdb55e5f49d233055878ec32bba1d05bf997b7da50e"
+  },
+  {
+   "file": "em_sshy_refetch_paper.json",
+   "redistributed": false,
+   "source": "东方财富 F10 公司概况接口 CompanySurveyAjax 的 sshy / sszjhhy 字段（逐股重抓）",
+   "fetched": "2026-12-14",
+   "use": "§2.3 与补充表 S2 的源标签对照",
+   "bytes": 540776,
+   "sha256": "c997ea03ae4f4b513614eb20609a9e10e10484859a0e423c7d53d984fad8c597"
+  },
+  {
+   "file": "em_business_mix_42_paper.json",
+   "redistributed": false,
+   "source": "东方财富 F10 经营分析接口 BusinessAnalysis/PageAjax 的主营构成（42 家）",
+   "fetched": "2026-12-14",
+   "use": "补充表 S2 迁移复核的主营产品依据",
+   "bytes": 3113262,
+   "sha256": "889ce426af2f0bee809a5cff9a90310ea8f6a5b33cbf8280b54f964af15d2430"
+  }
+ ]
 }

@@ -113,7 +113,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--panel", action="store_true",
                     help="另跑 §5.6 面板检验（每格点约 1 分钟）")
+    # 2026-12-12 加：审稿人 3 第 5 条要完整网格。--full-panel 让面板跑满 42 个格点，
+    # 结果写到 --out（默认不覆盖 cap_sensitivity.json，冻结副本由派生补入）。
+    ap.add_argument("--full-panel", action="store_true",
+                    help="面板跑满 BASE_Q × SQQ_Q 全部格点")
+    ap.add_argument("--out", default=None, help="输出路径（默认 cap_sensitivity.json）")
     a = ap.parse_args()
+    out_path = Path(a.out) if a.out else OUT
     RT, rd, tc, TECH, src = _load()
     print("═══ cap 分位敏感性扫描 ═══")
     print(f"  扰动比值取自 {src}")
@@ -206,15 +212,17 @@ def main():
     print(f"  广度与 gap：{len(rows)} 个格点")
 
     panel = []
-    if a.panel:
-        for qb, qg in PANEL_GRID:
+    grid = ([(qb, qg) for qb in BASE_Q for qg in SQQ_Q] if a.full_panel
+            else PANEL_GRID)
+    if a.panel or a.full_panel:
+        for qb, qg in grid:
             panel.append({"base_q": qb, "sqq_q": qg,
                           "production": (qb, qg) == (50, 75),
                           **_run_panel(d_series(qb, qg))})
             last = panel[-1]
             print(f"    P{qb} / P{qg}  tear {last.get('tear_auc')} "
                   f"p={last.get('tear_p')}  dd {last.get('dd_auc')} "
-                  f"p={last.get('dd_p')}")
+                  f"p={last.get('dd_p')}", flush=True)
 
     payload = {"generated": __import__("datetime").datetime.now()
                             .strftime("%Y-%m-%d %H:%M"),
@@ -224,8 +232,8 @@ def main():
                "production": {"base_q": 50, "sqq_q": 75},
                "min_ind_per_day": MIN_IND_PER_DAY,
                "breadth": rows, "panel": panel}
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
-    print(f"\n  → {OUT.name}")
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+    print(f"\n  → {out_path.name}")
     return 0
 
 
