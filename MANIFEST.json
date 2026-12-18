@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 15:57",
+ "generated": "2026-12-18 10:40",
  "note": "本目录是发布快照，生产系统绝不读取它；生产改动后需重跑 make_paper_release.py 才会同步。",
  "data": [
   {
@@ -262,6 +262,13 @@
    "desc": "附录 A.7 替代行业划分（证监会、申万二级快照、申万二级时点）下的面板检验与 gap 预报；含外部行业 → 科技侧的映射"
   },
   {
+   "file": "ew_common_period.json",
+   "src": "stock_cache/frozen/ew_common_period_paper.json",
+   "bytes": 1445,
+   "sha256": "ad9385615336673e",
+   "desc": "§7.4 ew_base 与 ew_full 在共同预报日上的 AUC 与差值的按日 bootstrap 区间"
+  },
+  {
    "file": "paper_claims.json",
    "generated": true,
    "src": "views/paper_cn.html (DOC_DATA.s7)",
@@ -499,8 +506,8 @@
    "file": "freeze_r2_evidence.py",
    "src": "stock_cache/freeze_r2_evidence.py",
    "group": "R2 替代划分",
-   "bytes": 4704,
-   "sha256": "c5d41980bcb53bf5",
+   "bytes": 4851,
+   "sha256": "77b8b74f9724672f",
    "desc": "把上述结论与外部快照只增不改地写入 frozen/，前后比对既有冻结件的 sha256"
   },
   {
@@ -510,6 +517,14 @@
    "bytes": 14416,
    "sha256": "58b1d7e37ecc0d4e",
    "desc": "撤回补充表 S2 的行业迁移后重建面板；自检复现 A.7 的自建分类一行"
+  },
+  {
+   "file": "ew_common_period_eval.py",
+   "src": "stock_cache/ew_common_period_eval.py",
+   "group": "R3 预警层",
+   "bytes": 5798,
+   "sha256": "ec0c0ae287ed2e48",
+   "desc": "ew_base 与 ew_full 在共同预报日上的比较与按日 bootstrap；自检复现表 31"
   }
  ],
  "missing": [],

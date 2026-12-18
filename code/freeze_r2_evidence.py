@@ -38,6 +38,7 @@ RESULTS = [
     ("cap_sensitivity_full.json", "cap_sensitivity_full_paper.json", "第5条 42 格完整网格（含面板）"),
     ("info_contract_check.json", "info_contract_paper.json", "第4条 追溯修订、迟报、名册"),
     ("alt_partition_check.json", "alt_partition_paper.json", "第4条 替代划分（证监会、申万二级快照/时点）"),
+    ("ew_common_period_eval.json", "ew_common_period_paper.json", "R3 第三轮第3条 ew_base/ew_full 共同预报日比较与按日 bootstrap"),
 ]
 SNAPSHOTS = [
     ("sw_clf_hist_snapshot_20261212.json", "sw_clf_hist_paper.json", "申万分类变动历史（2026-12-12 取得）"),

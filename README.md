@@ -6,11 +6,11 @@ and deep drawdowns in the China A-share market
 **English** | [中文](#中文说明)
 
 Data through **2026-08-26**; frozen window 2024-01-01 to 2026-08-26,
-642 trading days. Snapshot generated 2026-12-15 15:57 (Beijing time).
+642 trading days. Snapshot generated 2026-12-18 10:40 (Beijing time).
 
 ```
-data/   38 datasets   every input behind the paper's results, all taken from the frozen region
-code/   30 scripts    how the raw data becomes each indicator
+data/   39 datasets   every input behind the paper's results, all taken from the frozen region
+code/   31 scripts    how the raw data becomes each indicator
 MANIFEST.json         per-file sha256, byte size and source path
 GLOSSARY.md           every Chinese key, industry and sector name, mapped to English
 ```
@@ -166,11 +166,11 @@ See `LICENSE`. Cite via `CITATION.cff` or the DOI recorded there.
 [English](#a-coupling-diagnostic-for-event-based-forecast-evaluation) | **中文**
 
 数据截止日 **2026-08-26**；冻结窗口 2024-01-01 ~ 2026-08-26，642 个交易日。
-本快照生成于 2026-12-15 15:57（北京时间）。
+本快照生成于 2026-12-18 10:40（北京时间）。
 
 ```
-data/   38 个数据集     论文全部结论的输入，全部取自冻结区
-code/   30 份构造代码   把数据变成指标的方法
+data/   39 个数据集     论文全部结论的输入，全部取自冻结区
+code/   31 份构造代码   把数据变成指标的方法
 MANIFEST.json          逐文件 sha256、字节数与来源路径
 GLOSSARY.md            数据里全部中文键名、行业名、板块名的中英对照
 ```

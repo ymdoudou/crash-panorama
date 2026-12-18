@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-17 17:58:25",
+  "window": [
+    "2024-01-02",
+    "2026-08-26"
+  ],
+  "label": "SEVERE start within 10 trading days; days inside any episode excluded",
+  "own_sample": {
+    "ew_base": {
+      "auc": 0.8726,
+      "n": 390,
+      "pos": 50
+    },
+    "ew_full": {
+      "auc": 0.8749,
+      "n": 361,
+      "pos": 50
+    }
+  },
+  "common": {
+    "n": 361,
+    "pos": 50,
+    "neg": 311,
+    "pairs": 15550,
+    "first_date": "2024-03-29",
+    "last_date": "2026-08-26",
+    "auc": {
+      "ew_base": 0.8608,
+      "ew_full": 0.8749
+    },
+    "diff_full_minus_base": 0.0141
+  },
+  "bootstrap": {
+    "unit": "forecast day",
+    "B": 2000,
+    "main_block": 20,
+    "by_block": {
+      "20": {
+        "ci95": [
+          -0.0231,
+          0.0635
+        ],
+        "p": 0.4967,
+        "n_valid": 1997,
+        "n_missing": 3,
+        "se": 0.0223
+      },
+      "10": {
+        "ci95": [
+          -0.0204,
+          0.0585
+        ],
+        "p": 0.4494,
+        "n_valid": 1998,
+        "n_missing": 2,
+        "se": 0.0199
+      },
+      "40": {
+        "ci95": [
+          -0.0187,
+          0.0627
+        ],
+        "p": 0.4412,
+        "n_valid": 1999,
+        "n_missing": 1,
+        "se": 0.0208
+      }
+    },
+    "ci": "percentile 95%",
+    "p": "2*min(P(D*<=0), P(D*>=0))"
+  },
+  "coverage": {
+    "ew_full_first_date": "2024-03-29",
+    "severe_starts_before_ew_full": [
+      "2024-01-02"
+    ]
+  }
+}
